@@ -1,2 +1,2 @@
-# ApplyAI
-ApplyAI is a web based application to apply jobs via uploading resume with agentic AI
+# ShopMindAI
+“The Intelligent Assistant for Small Retail Shops”
